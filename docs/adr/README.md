@@ -95,6 +95,7 @@ Use the [ADR template](template.md) when creating a new architectural decision r
 | ADR-0002 | [Establish Crate Dependency Boundaries](0002-establish-crate-dependency-boundaries.md) | workspace | Accepted | 2026-12-07 |
 | ADR-0003 | [Adopt Capability-Based Branching](0003-adopt-capability-based-branching.md)           | workspace | Accepted | 2026-12-07 |
 | ADR-0004 | [Adopt Conventional Commits](0004-adopt-conventional-commits.md)                       | workspace | Accepted | 2026-12-07 |
+| ADR-0005 | [Automate Changelog Generation](0005-automate-changelog-generation.md)                 | workspace | Accepted | 2026-12-07 |
 
 No architectural decision records have been registered yet.
 
