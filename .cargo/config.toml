@@ -1,0 +1,8 @@
+[alias]
+c = "check --workspace --all-features --all-targets"
+t = "test --workspace --all-features"
+lint = "clippy --workspace --all-features --all-targets"
+lint-strict = "clippy --workspace --all-features --all-targets -- -D warnings"
+doc-all = "doc --workspace --lib --all-features --no-deps"
+fmt-check = "fmt --all -- --check"
+qyra = "run --package qyra-cli --bin qyra --"

@@ -1,0 +1,18 @@
+[package]
+name = "qyra-core"
+description = "Core abstractions and shared types for the Qyra SQL toolkit."
+publish.workspace = true
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+authors.workspace = true
+categories.workspace = true
+keywords.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

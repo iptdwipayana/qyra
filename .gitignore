@@ -1,0 +1,36 @@
+# Rust
+/target/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Local configuration
+/config/local.toml
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Test artifacts
+/coverage/
+/artifacts/
+*.profraw
+*.profdata
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

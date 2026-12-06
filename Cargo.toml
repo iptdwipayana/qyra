@@ -1,0 +1,59 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/qyra",
+    "crates/qyra-core",
+    "crates/qyra-incant",
+    "crates/qyra-bind",
+    "crates/qyra-epoch",
+    "crates/qyra-pg",
+    "crates/qyra-mysql",
+    "crates/qyra-sqlite",
+    "crates/qyra-cli",
+]
+
+[workspace.package]
+publish = false
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/iptdwipayana/qyra"
+readme = "https://github.com/iptdwipayana/qyra/blob/main/README.md"
+authors = ["Dwi Payana <iptdwipayana@gmail.com>"]
+categories = ["database", "database-implementation"]
+keywords = ["database", "sql", "query", "orm", "migration"]
+rust-version = "1.85"
+
+[workspace.dependencies]
+qyra = { version = "0.1.0", path = "crates/qyra", default-featurs = false }
+qyra-core = { version = "0.1.0", path = "crates/qyra-core" }
+qyra-incant = { version = "0.1.0", path = "crates/qyra-incant" }
+qyra-bind = { version = "0.1.0", path = "crates/qyra-bind" }
+qyra-epoch = { version = "0.1.0", path = "crates/qyra-epoch" }
+qyra-pg = { version = "0.1.0", path = "crates/qyra-pg" }
+qyra-mysql = { version = "0.1.0", path = "crates/qyra-mysql" }
+qyra-sqlite = { version = "0.1.0", path = "crates/qyra-sqlite" }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.rustdoc]
+broken_intra_doc_links = "deny"
+bare_urls = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[profile.bench]
+debug = true

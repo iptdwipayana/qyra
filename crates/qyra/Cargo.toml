@@ -1,0 +1,46 @@
+[package]
+name = "qyra"
+description = "A modular, type-safe, and database-agnostic SQL toolkit for Rust."
+publish.workspace = true
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+authors.workspace = true
+categories.workspace = true
+keywords.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+qyra-core.workspace = true
+
+# Toolkit deps
+qyra-incant = { workspace = true, optional = true }
+qyra-bind = { workspace = true, optional = true }
+qyra-epoch = { workspace = true, optional = true }
+
+# Driver deps
+qyra-pg = { workspace = true, optional = true }
+qyra-mysql = { workspace = true, optional = true }
+qyra-sqlite = { workspace = true, optional = true }
+
+[features]
+default = []
+
+# Toolkit features
+incant = ["dep:qyra-incant"]
+bind = ["dep:qyra-incant", "dep:qyra-bind"]
+epoch = ["dep:qyra-incant", "dep:qyra-epoch"]
+
+# Driver features
+pg = ["dep:qyra-pg"]
+mysql = ["dep:qyra-mysql"]
+sqlite = ["dep:qyra-sqlite"]
+
+drivers = ["pg", "mysql", "sqlite"]
+toolkits = ["incant", "bind", "epoch"]
+full = ["drivers", "toolkits"]
+
+[lints]
+workspace = true

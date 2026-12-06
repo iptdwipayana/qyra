@@ -1,0 +1,25 @@
+[package]
+name = "qyra-cli"
+description = "Command-line interface for the Qyra SQL toolkit."
+publish.workspace = true
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+authors.workspace = true
+keywords.workspace = true
+rust-version.workspace = true
+
+categories = ["command-line", "command-line-utilitiy", "database"]
+
+[dependencies]
+qyra = { workspace = true, features = ["epoch", "drivers"] }
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "qyra"
+path = "src/main.rs"
+doc = false
