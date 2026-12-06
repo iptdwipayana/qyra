@@ -129,8 +129,9 @@ Use the [PRD template](template.md) when creating a new product requirements doc
 
 ## Index
 
-| ID  | Product or Capability | Scope | Status | Target Release |
-| --- | --------------------- | ----- | ------ | -------------- |
+| ID       | Product or Capability | Scope     | Status   | Target Release |
+| -------- | --------------------- | --------- | -------- | -------------- |
+| PRD-0001 | [Qyra](0001-qyra.md)  | workspace | Approved | v0.1.0 (MVP)   |
 
 No product requirements documents have been registered yet.
 
