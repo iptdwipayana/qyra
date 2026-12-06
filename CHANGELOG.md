@@ -27,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **adr:** Register ADR-0006 in decision record index (`daf57d5`)
 - **prd:** Establish primary Qyra product requirements (`0af98d1`)
 - **prd:** Register PRD-0001 in requirements document index (`63c5940`)
+- **prd:** Mark documentation foundation as completed (`b691372`)
 
 
 ### Maintenance
