@@ -98,6 +98,7 @@ Use the [ADR template](template.md) when creating a new architectural decision r
 | ADR-0005 | [Automate Changelog Generation](0005-automate-changelog-generation.md)                     | workspace | Accepted | 2026-12-07 |
 | ADR-0006 | [Establish Documentation Conventions](0006-establish-documentation-conventions.md)         | workspace | Accepted | 2026-12-07 |
 | ADR-0007 | [Establish Core Architectural Boundaries](0007-establish-core-architectural-boundaries.md) | core      | Accepted | 2026-12-07 |
+| ADR-0008 | [Establish SQL Dialect Representation](0008-establish-sql-dialect-representation.md)       | core      | Accepted | 2026-12-07 |
 
 No architectural decision records have been registered yet.
 
