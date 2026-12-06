@@ -89,8 +89,9 @@ Use the [ADR template](template.md) when creating a new architectural decision r
 
 ## Index
 
-| ID  | Decision | Scope | Status | Date |
-| --- | -------- | ----- | ------ | ---- |
+| ID       | Decision                                                   | Scope     | Status   | Date       |
+| -------- | ---------------------------------------------------------- | --------- | -------- | ---------- |
+| ADR-0001 | [Adopt Modular Workspace](0001-adopt-modular-workspace.md) | workspace | Accepted | 2026-12-06 |
 
 No architectural decision records have been registered yet.
 
