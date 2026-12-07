@@ -45,3 +45,8 @@
 //! - MIT License.
 //!
 //! At your option.
+
+pub mod dialect;
+
+pub use dialect::Dialect;
+pub use dialect::ParseDialectError;
