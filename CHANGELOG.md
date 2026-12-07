@@ -28,6 +28,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **prd:** Establish primary Qyra product requirements (`0af98d1`)
 - **prd:** Register PRD-0001 in requirements document index (`63c5940`)
 - **prd:** Mark documentation foundation as completed (`b691372`)
+- **prd:** Establish Core product requirements (`35c3240`)
+- **prd:** Register PRD-0002 in requirements document index (`bb92c73`)
+- **adr:** Establish Core architectural boundaries (`e2ac28b`)
+- **adr:** Register ADR-0007 in decision record index (`7736c64`)
+- **adr:** Establish SQL dialect representation (`2c9e16a`)
+- **adr:** Register ADR-0008 in decision record index (`ff585e4`)
+- **adr:** Establish database type and value representation (`edf4e38`)
+- **adr:** Register ADR-0009 in decision record index (`c1d0945`)
+- **adr:** Establish compiled statement and parameter representation (`983b3dd`)
+- **adr:** Register ADR-0010 in decision record index (`bf70115`)
+- **adr:** Establish Core error handling strategy (`84298e9`)
+- **adr:** Register ADR-0011 in decision record index (`cfa07b0`)
+- **prd:** Finalize Core architecture and implementation plan (`6d613d8`)
 
 
 ### Maintenance
