@@ -101,6 +101,7 @@ Use the [ADR template](template.md) when creating a new architectural decision r
 | ADR-0008 | [Establish SQL Dialect Representation](0008-establish-sql-dialect-representation.md)                                           | core      | Accepted | 2026-12-07 |
 | ADR-0009 | [Establish Database Type and Value Representation](0009-establish-database-type-and-value-representation.md)                   | core      | Accepted | 2026-12-07 |
 | ADR-0010 | [Establish Compiled Statement and Parameter Representation](0010-establish-compiled-statement-and-parameter-representation.md) | core      | Accepted | 2026-12-07 |
+| ADR-0011 | [Establish Error Handling Strategy](0011-establish-error-handling-strategy.md)                                                 | core      | Accepted | 2026-12-07 |
 
 No architectural decision records have been registered yet.
 
