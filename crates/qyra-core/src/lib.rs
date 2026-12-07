@@ -46,7 +46,9 @@
 //!
 //! At your option.
 
+pub mod datatype;
 pub mod dialect;
 
+pub use datatype::DataType;
 pub use dialect::Dialect;
 pub use dialect::ParseDialectError;
