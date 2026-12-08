@@ -49,11 +49,14 @@
 pub mod datatype;
 pub mod dialect;
 pub mod parameter;
+pub mod statement;
 pub mod value;
 
 pub use datatype::DataType;
 pub use dialect::Dialect;
 pub use dialect::ParseDialectError;
 pub use parameter::Parameters;
+pub use statement::CompiledStatement;
+pub use statement::CompiledStatementError;
 pub use value::Value;
 pub use value::ValueConversionError;
