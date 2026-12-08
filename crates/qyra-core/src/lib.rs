@@ -48,10 +48,12 @@
 
 pub mod datatype;
 pub mod dialect;
+pub mod parameter;
 pub mod value;
 
 pub use datatype::DataType;
 pub use dialect::Dialect;
 pub use dialect::ParseDialectError;
+pub use parameter::Parameters;
 pub use value::Value;
 pub use value::ValueConversionError;
